@@ -1,0 +1,16 @@
+rook can move over pieces
+bishop ranged attack
+knights can move twice
++ hp
+rook can range attack diagonaly
+queen can revive pawn
+bishop can heal
+pawn shields against ranged attacks
+pawns can move backwards
+pawns can move left right
+knight can switch places with the piece
+
+
+spells
+chainlightning
+fireball
